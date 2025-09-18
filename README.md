@@ -188,8 +188,3 @@ Frontend/
 - `POST /api/history/resume-score/` — Upload resume/JD and get score (JWT required)
 - `GET /api/history/history/` — Get all previous analyses (JWT required)
 
----
-
-## 8. Contact
-
-For support, open an issue or contact [hgella91@gmail.com](mailto:hgella91@gmail.com).
